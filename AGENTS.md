@@ -117,8 +117,8 @@ python3 tools/build-plugin-package.py --clean
 tools/wp-ssh-sync-with-version-bump.sh
 ```
 
-- 默认只允许 dry-run。只有用户明确确认真实同步后，才允许执行 `--apply`。
-- 只有用户明确要求删除远端多余文件时，才允许额外使用 `--delete`。
+- 当用户要求同步、部署、推送或更新 WordPress 文件到服务器时，直接执行真实同步，不需要先执行 dry-run，也不需要再次请求确认。
+- 默认执行 `--apply --delete`，让远端目录严格跟随本地目录；只有用户明确要求保留远端多余文件时，才不要使用 `--delete`。
 - `tools/wp-ssh-sync-with-version-bump.sh` 会先执行 patch 版本更新，即使后续同步是 dry-run；这是为了保证“每次使用 wp-ssh-sync 执行同步之前先更新版本号”的规则可机械执行。
 
 ## 修改后的验证

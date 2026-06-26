@@ -1,4 +1,4 @@
 interface:
   display_name: "WordPress SSH Sync"
   short_description: "通过SSH同步WordPress目录映射"
-  default_prompt: "使用 $wp-ssh-sync 根据项目 .env 对 WordPress SSH 目录同步执行 dry-run。"
+  default_prompt: "使用 $wp-ssh-sync 根据项目 .env 直接真实同步 WordPress 目录映射，并默认使用 --delete。"

@@ -2,7 +2,7 @@
 /*
 Plugin Name: JunDongWeb Elementor Extensions
 Description: Custom Elementor extensions for JunDongWeb.
-Version: 0.1.1
+Version: 1.0.0
 Author: JunDongWeb
 Author URI: https://www.jundongweb.com
 Text Domain: jundongweb-elementor-extensions
@@ -16,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'JUNDONGWEB_EE_VERSION', '0.1.1' );
+define( 'JUNDONGWEB_EE_VERSION', '1.0.0' );
 define( 'JUNDONGWEB_EE_FILE', __FILE__ );
 define( 'JUNDONGWEB_EE_PATH', plugin_dir_path( __FILE__ ) );
 define( 'JUNDONGWEB_EE_URL', plugin_dir_url( __FILE__ ) );
