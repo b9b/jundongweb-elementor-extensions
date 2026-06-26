@@ -1,0 +1,31 @@
+########################################
+# 项目级 Codex 配置
+# 说明：
+# 1. 这份配置尽量只保留当前版本更常见、更稳妥的字段
+# 2. 避免使用 [agents] / [model] / [permissions] 这类
+#    可能不被当前版本识别的嵌套结构
+# 3. 复杂的多代理分工，建议放到 AGENTS.md，而不是这里
+########################################
+
+# 使用模型
+model = "gpt-5.5"
+
+# 推理强度
+# 可选值通常类似：low / medium / high / xhigh
+model_reasoning_effort = "xhigh"
+
+# 审批策略
+# never = 不弹确认，直接执行
+approval_policy = "never"
+
+# 沙箱模式
+# danger-full-access = 最高权限
+sandbox_mode = "danger-full-access"
+
+[history]
+# 保存全部历史记录
+persistence = "save-all"
+
+[mcp_servers.playwright]
+command = "npx"
+args = ["-y", "@playwright/mcp@0.0.75"]

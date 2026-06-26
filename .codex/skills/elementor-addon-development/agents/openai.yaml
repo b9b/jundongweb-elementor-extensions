@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elementor 扩展开发"
+  short_description: "按官方文档开发 Elementor 自用扩展插件"
+  default_prompt: "Use $elementor-addon-development to implement an Elementor addon or widget according to official Elementor developer guidance."

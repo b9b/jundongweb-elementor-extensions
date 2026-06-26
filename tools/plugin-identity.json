@@ -1,0 +1,14 @@
+{
+  "plugin_name": "JunDongWeb Elementor Extensions",
+  "description": "Custom Elementor extensions for JunDongWeb.",
+  "author": "JunDongWeb",
+  "author_uri": "https://www.jundongweb.com",
+  "text_domain": "jundongweb-elementor-extensions",
+  "php_namespace": "JunDongWeb\\ElementorExtensions",
+  "php_package": "JunDongWeb_Elementor_Extensions",
+  "function_prefix": "jundongweb_ee",
+  "constant_prefix": "JUNDONGWEB_EE",
+  "widget_category": "jundongweb",
+  "asset_handle_prefix": "jundongweb-ee",
+  "main_plugin_file": "src/jundongweb-elementor-extensions.php"
+}
